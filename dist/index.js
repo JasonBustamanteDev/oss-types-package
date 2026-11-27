@@ -39,3 +39,11 @@ export var LanguagesFormFields;
     LanguagesFormFields["LANGUAGE"] = "language";
     LanguagesFormFields["PROFICIENCY"] = "proficiency";
 })(LanguagesFormFields || (LanguagesFormFields = {}));
+export var MessageHistoryRoles;
+(function (MessageHistoryRoles) {
+    MessageHistoryRoles["WORKER_SERVICE"] = "worker_service";
+    MessageHistoryRoles["QUEUE_API_SERVICE"] = "queue_api_service";
+    MessageHistoryRoles["USER"] = "user";
+})(MessageHistoryRoles || (MessageHistoryRoles = {}));
+export const BROWSER_AUTOMATION_QUEUE_NAME = "cloud-browser-automation-queue";
+export const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages";

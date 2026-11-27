@@ -51,3 +51,13 @@ export type JobSearchFilters = {
   remote: string;
   jobType: string;
 };
+
+export enum MessageHistoryRoles {
+  WORKER_SERVICE = "worker_service", // the worker
+  QUEUE_API_SERVICE = "queue_api_service", // the enqueue api
+  USER = "user", // the user
+}
+
+export const BROWSER_AUTOMATION_QUEUE_NAME = "cloud-browser-automation-queue";
+
+export const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages"
