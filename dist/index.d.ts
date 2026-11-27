@@ -34,6 +34,11 @@ export declare enum LanguagesFormFields {
     LANGUAGE = "language",
     PROFICIENCY = "proficiency"
 }
+export declare enum SupabaseRealtimeModes {
+    BROADCAST = "broadcast",
+    PRESENCE = "presence",
+    POSTGRES_CHANGES = "postgres_changes"
+}
 export type JobSearchFilters = {
     role: string;
     jobLocation: string;

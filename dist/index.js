@@ -39,6 +39,12 @@ export var LanguagesFormFields;
     LanguagesFormFields["LANGUAGE"] = "language";
     LanguagesFormFields["PROFICIENCY"] = "proficiency";
 })(LanguagesFormFields || (LanguagesFormFields = {}));
+export var SupabaseRealtimeModes;
+(function (SupabaseRealtimeModes) {
+    SupabaseRealtimeModes["BROADCAST"] = "broadcast";
+    SupabaseRealtimeModes["PRESENCE"] = "presence";
+    SupabaseRealtimeModes["POSTGRES_CHANGES"] = "postgres_changes";
+})(SupabaseRealtimeModes || (SupabaseRealtimeModes = {}));
 export var MessageHistoryRoles;
 (function (MessageHistoryRoles) {
     MessageHistoryRoles["WORKER_SERVICE"] = "worker_service";
