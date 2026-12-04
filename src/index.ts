@@ -20,6 +20,7 @@ export enum ChannelEvents {
   HUMAN_INTERVENTION_REQUIRED = "Human in the loop actions required",
   UPDATE = "latest update",
   STOP_SESSION = "stop session",
+  SESSION_ENDED_SUCCESSFULLY = "session ended successfully",
   SWITCH_TO_MAIN_TAB = "make iframe preview the main tab",
   SWITCH_TO_SECONDARY_TAB = "make iframe preview the secondary tab",
 }

@@ -19,6 +19,7 @@ export var ChannelEvents;
     ChannelEvents["HUMAN_INTERVENTION_REQUIRED"] = "Human in the loop actions required";
     ChannelEvents["UPDATE"] = "latest update";
     ChannelEvents["STOP_SESSION"] = "stop session";
+    ChannelEvents["SESSION_ENDED_SUCCESSFULLY"] = "session ended successfully";
     ChannelEvents["SWITCH_TO_MAIN_TAB"] = "make iframe preview the main tab";
     ChannelEvents["SWITCH_TO_SECONDARY_TAB"] = "make iframe preview the secondary tab";
 })(ChannelEvents || (ChannelEvents = {}));
