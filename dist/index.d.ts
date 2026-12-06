@@ -1,3 +1,4 @@
+export * from "./supabase_types.js";
 export declare const PROFILE_FORMS: {
     readonly PERSONAL_DETAILS: "personalDetails";
     readonly LOCATION: "location";

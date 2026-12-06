@@ -1,3 +1,4 @@
+export * from "./supabase_types.js";
 export const PROFILE_FORMS = {
     PERSONAL_DETAILS: "personalDetails",
     LOCATION: "location",
