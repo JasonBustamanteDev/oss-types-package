@@ -11,3 +11,6 @@ It's not too difficult, but I'm choosing to keep simple types and variables in h
 
 DO NOT STORE API KEYS, SECRETS, OR PROPRIETARY CODE IN HERE
 If you must do the above, make the repo private first
+
+HOW TO UPDATE TYPES WHEN DB SCHEMAS CHANGE
+npx supabase gen types typescript --remote="jgvuigssexmkwtoqfvbt" --schema public > src/supabase_types.ts
