@@ -71,3 +71,4 @@ export type EnqueueEndpointBodySchema = Omit<QueueItemPayload, 'authId'>;
 export declare const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
 export declare const FIRST_LOGIN_QUEUE_NAME = "first-login-session";
 export declare const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages";
+export declare const PROFILES_TABLE_NAME = "jobSearchProfiles";

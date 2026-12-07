@@ -85,3 +85,4 @@ export const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session"
 export const FIRST_LOGIN_QUEUE_NAME = "first-login-session";
 
 export const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages"
+export const PROFILES_TABLE_NAME = "jobSearchProfiles";
