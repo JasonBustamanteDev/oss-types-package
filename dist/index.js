@@ -22,6 +22,8 @@ export var ChannelEvents;
     ChannelEvents["STOP_SESSION"] = "stop session";
     ChannelEvents["SESSION_ENDED_SUCCESSFULLY"] = "session ended successfully";
     ChannelEvents["SESSION_ENDED_IN_FAILURE"] = "session ended in failure";
+    ChannelEvents["AUTH_WALLED"] = "user is not authenticated when they should be";
+    ChannelEvents["NOT_AUTH_WALLED"] = "user is authenticated when they should not be";
     ChannelEvents["SWITCH_TO_MAIN_TAB"] = "make iframe preview the main tab";
     ChannelEvents["SWITCH_TO_SECONDARY_TAB"] = "make iframe preview the secondary tab";
 })(ChannelEvents || (ChannelEvents = {}));
