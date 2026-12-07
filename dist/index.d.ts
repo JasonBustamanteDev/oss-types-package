@@ -60,14 +60,15 @@ export declare enum MessageHistoryRoles {
     USER = "user"
 }
 export type QueueItemPayload = {
-    jobPlatform: JobPlatforms;
     authId: string;
+    contextId: string;
+    jobPlatform: JobPlatforms;
     searchFilters: JobSearchFilters;
     profileData: Record<string, any>;
     formFieldDescriptions: Record<string, string>;
     hasUserSignedIn: boolean;
 };
-export type EnqueueEndpointBodySchema = Omit<QueueItemPayload, 'authId'>;
+export type EnqueueEndpointBodySchema = Omit<QueueItemPayload, 'authId' | 'contextId'>;
 export declare const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
 export declare const FIRST_LOGIN_QUEUE_NAME = "first-login-session";
 export declare const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages";
