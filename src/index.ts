@@ -67,7 +67,7 @@ export enum MessageHistoryRoles {
   USER = "user", // the user
 }
 
-export const LINKEDIN_JOBHUNT_QUEUE_NAME = "linkedin-jobhunt-session";
-export const LINKEDIN_FIRST_LOGIN_QUEUE_NAME = "linkedin-first-login-session";
+export const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
+export const FIRST_LOGIN_QUEUE_NAME = "first-login-session";
 
 export const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages"

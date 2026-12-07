@@ -56,6 +56,6 @@ export declare enum MessageHistoryRoles {
     QUEUE_API_SERVICE = "queue_api_service",// the enqueue api
     USER = "user"
 }
-export declare const LINKEDIN_JOBHUNT_QUEUE_NAME = "linkedin-jobhunt-session";
-export declare const LINKEDIN_FIRST_LOGIN_QUEUE_NAME = "linkedin-first-login-session";
+export declare const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
+export declare const FIRST_LOGIN_QUEUE_NAME = "first-login-session";
 export declare const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages";
