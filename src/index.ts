@@ -76,10 +76,9 @@ export type QueueItemPayload = {
   searchFilters: JobSearchFilters;
   profileData: Record<string, any>;
   formFieldDescriptions: Record<string, string>;
-};
-export type EnqueueEndpointBodySchema = Omit<QueueItemPayload, 'authId'> & {
   hasUserSignedIn: boolean
 };
+export type EnqueueEndpointBodySchema = Omit<QueueItemPayload, 'authId'>;
 
 
 export const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
