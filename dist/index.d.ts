@@ -19,6 +19,7 @@ export declare enum ChannelEvents {
     UPDATE = "latest update",
     STOP_SESSION = "stop session",
     SESSION_ENDED_SUCCESSFULLY = "session ended successfully",
+    SESSION_ENDED_IN_FAILURE = "session ended in failure",
     SWITCH_TO_MAIN_TAB = "make iframe preview the main tab",
     SWITCH_TO_SECONDARY_TAB = "make iframe preview the secondary tab"
 }
