@@ -31,7 +31,8 @@ export enum ChannelEvents {
 
   // Events emitted by Nuxt Client (prefix __)
   __STOP_SESSION = "stop session",
-  __USER_CLAIMS_TO_BE_FINISHED_FIRST_AUTH = "user says they are done logging in",
+  __USER_CLAIMS_FINISHED_LINKEDIN_AUTH = "user says they are done logging in",
+  __USER_CLAIMS_FINISHED_INDEED_AUTH = "user says they are done logging in",
 }
 
 export enum WorkExperienceFormFields {

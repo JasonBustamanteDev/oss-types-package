@@ -24,7 +24,8 @@ export declare enum ChannelEvents {
     SWITCH_TO_MAIN_TAB = "make iframe preview the main tab",
     SWITCH_TO_SECONDARY_TAB = "make iframe preview the secondary tab",
     __STOP_SESSION = "stop session",
-    __USER_CLAIMS_TO_BE_FINISHED_FIRST_AUTH = "user says they are done logging in"
+    __USER_CLAIMS_FINISHED_LINKEDIN_AUTH = "user says they are done logging in",
+    __USER_CLAIMS_FINISHED_INDEED_AUTH = "user says they are done logging in"
 }
 export declare enum WorkExperienceFormFields {
     JOB_TITLE = "jobTitle",
