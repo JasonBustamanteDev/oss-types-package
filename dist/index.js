@@ -16,16 +16,19 @@ export var JobPlatforms;
 })(JobPlatforms || (JobPlatforms = {}));
 export var ChannelEvents;
 (function (ChannelEvents) {
+    // Events emitted by the worker (no prefix)
     ChannelEvents["PREVIEW_READY"] = "live preview is ready";
     ChannelEvents["HUMAN_INTERVENTION_REQUIRED"] = "Human in the loop actions required";
-    ChannelEvents["UPDATE"] = "latest update";
-    ChannelEvents["STOP_SESSION"] = "stop session";
-    ChannelEvents["SESSION_ENDED_SUCCESSFULLY"] = "session ended successfully";
-    ChannelEvents["SESSION_ENDED_IN_FAILURE"] = "session ended in failure";
     ChannelEvents["AUTH_WALLED"] = "user is not authenticated when they should be";
     ChannelEvents["NOT_AUTH_WALLED"] = "user is authenticated when they should not be";
+    ChannelEvents["SESSION_ENDED_SUCCESSFULLY"] = "session ended successfully";
+    ChannelEvents["SESSION_ENDED_IN_FAILURE"] = "session ended in failure";
+    ChannelEvents["UPDATE"] = "latest update";
     ChannelEvents["SWITCH_TO_MAIN_TAB"] = "make iframe preview the main tab";
     ChannelEvents["SWITCH_TO_SECONDARY_TAB"] = "make iframe preview the secondary tab";
+    // Events emitted by Nuxt Client (prefix __)
+    ChannelEvents["__STOP_SESSION"] = "stop session";
+    ChannelEvents["__USER_CLAIMS_TO_BE_FINISHED_FIRST_AUTH"] = "user says they are done logging in";
 })(ChannelEvents || (ChannelEvents = {}));
 export var WorkExperienceFormFields;
 (function (WorkExperienceFormFields) {

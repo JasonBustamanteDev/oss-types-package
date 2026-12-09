@@ -18,16 +18,20 @@ export enum JobPlatforms {
 }
 
 export enum ChannelEvents {
+  // Events emitted by the worker (no prefix)
   PREVIEW_READY = "live preview is ready",
   HUMAN_INTERVENTION_REQUIRED = "Human in the loop actions required",
-  UPDATE = "latest update",
-  STOP_SESSION = "stop session",
-  SESSION_ENDED_SUCCESSFULLY = "session ended successfully",
-  SESSION_ENDED_IN_FAILURE = "session ended in failure",
   AUTH_WALLED = "user is not authenticated when they should be",
   NOT_AUTH_WALLED = "user is authenticated when they should not be",
+  SESSION_ENDED_SUCCESSFULLY = "session ended successfully",
+  SESSION_ENDED_IN_FAILURE = "session ended in failure",
+  UPDATE = "latest update",
   SWITCH_TO_MAIN_TAB = "make iframe preview the main tab",
   SWITCH_TO_SECONDARY_TAB = "make iframe preview the secondary tab",
+
+  // Events emitted by Nuxt Client (prefix __)
+  __STOP_SESSION = "stop session",
+  __USER_CLAIMS_TO_BE_FINISHED_FIRST_AUTH = "user says they are done logging in",
 }
 
 export enum WorkExperienceFormFields {
@@ -73,7 +77,7 @@ export enum MessageHistoryRoles {
 export type QueueItemPayload = {
   authId: string;
   contextId: string;
-  
+
   jobPlatform: JobPlatforms;
   searchFilters: JobSearchFilters;
   profileData: Record<string, any>;
