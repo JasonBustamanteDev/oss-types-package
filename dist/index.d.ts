@@ -73,9 +73,11 @@ export type QueueItemPayload = {
     hasUserSignedIn: boolean;
 };
 export type EnqueueEndpointBodySchema = Omit<QueueItemPayload, 'authId' | 'contextId'>;
-export declare const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages";
-export declare const PROFILES_TABLE_NAME = "jobSearchProfiles";
 export declare enum LinkedInQueueNames {
     FIRST_AUTH = "linkedin-first-authentication",
     BROWSER_AUTOMATION = "linkedin-automated-job-applications"
+}
+export declare enum PostgresTables {
+    MESSAGE_HISTORY = "jobhuntSessionMessages",
+    PROFILES = "jobSearchProfiles"
 }
