@@ -24,7 +24,8 @@ export declare enum ChannelEvents {
     NEW_TAB_OPENED = "new tab opened",
     SWITCH_TO_MAIN_TAB = "make iframe preview the main tab",
     SWITCH_TO_SECONDARY_TAB = "make iframe preview the secondary tab",
-    __STOP_SESSION = "stop session",
+    __STOP_LINKEDIN_FIRST_AUTH_SESSION = "stop linkedin first auth session",
+    __STOP_LINKEDIN_JOBHUNT_SESSION = "stop linkedin automated jobhunt session",
     __USER_CLAIMS_FINISHED_LINKEDIN_AUTH = "user says they are done logging in",
     __USER_CLAIMS_FINISHED_INDEED_AUTH = "user says they are done logging in"
 }

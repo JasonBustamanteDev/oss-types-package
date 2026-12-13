@@ -31,7 +31,9 @@ export enum ChannelEvents {
   SWITCH_TO_SECONDARY_TAB = "make iframe preview the secondary tab",
 
   // Events emitted by Nuxt Client (prefix __)
-  __STOP_SESSION = "stop session",
+  __STOP_LINKEDIN_FIRST_AUTH_SESSION = "stop linkedin first auth session",
+  __STOP_LINKEDIN_JOBHUNT_SESSION = "stop linkedin automated jobhunt session",
+
   __USER_CLAIMS_FINISHED_LINKEDIN_AUTH = "user says they are done logging in",
   __USER_CLAIMS_FINISHED_INDEED_AUTH = "user says they are done logging in",
 }
@@ -96,4 +98,5 @@ export enum LinkedInQueueNames {
   BROWSER_AUTOMATION = "linkedin-automated-job-applications",
 }
 
-
+// export const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
+// export const FIRST_LOGIN_QUEUE_NAME = "first-login-session";

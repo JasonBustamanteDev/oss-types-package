@@ -28,7 +28,8 @@ export var ChannelEvents;
     ChannelEvents["SWITCH_TO_MAIN_TAB"] = "make iframe preview the main tab";
     ChannelEvents["SWITCH_TO_SECONDARY_TAB"] = "make iframe preview the secondary tab";
     // Events emitted by Nuxt Client (prefix __)
-    ChannelEvents["__STOP_SESSION"] = "stop session";
+    ChannelEvents["__STOP_LINKEDIN_FIRST_AUTH_SESSION"] = "stop linkedin first auth session";
+    ChannelEvents["__STOP_LINKEDIN_JOBHUNT_SESSION"] = "stop linkedin automated jobhunt session";
     ChannelEvents["__USER_CLAIMS_FINISHED_LINKEDIN_AUTH"] = "user says they are done logging in";
     ChannelEvents["__USER_CLAIMS_FINISHED_INDEED_AUTH"] = "user says they are done logging in";
 })(ChannelEvents || (ChannelEvents = {}));
@@ -68,3 +69,5 @@ export var LinkedInQueueNames;
     LinkedInQueueNames["FIRST_AUTH"] = "linkedin-first-authentication";
     LinkedInQueueNames["BROWSER_AUTOMATION"] = "linkedin-automated-job-applications";
 })(LinkedInQueueNames || (LinkedInQueueNames = {}));
+// export const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
+// export const FIRST_LOGIN_QUEUE_NAME = "first-login-session";
