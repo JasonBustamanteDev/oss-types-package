@@ -88,9 +88,12 @@ export type QueueItemPayload = {
 };
 export type EnqueueEndpointBodySchema = Omit<QueueItemPayload, 'authId' | 'contextId'>;
 
-
-export const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
-export const FIRST_LOGIN_QUEUE_NAME = "first-login-session";
-
 export const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages"
 export const PROFILES_TABLE_NAME = "jobSearchProfiles";
+
+export enum LinkedInQueueNames {
+  FIRST_AUTH = "linkedin-first-authentication",
+  BROWSER_AUTOMATION = "linkedin-automated-job-applications",
+}
+
+

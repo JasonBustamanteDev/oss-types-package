@@ -61,7 +61,10 @@ export var MessageHistoryRoles;
     MessageHistoryRoles["QUEUE_API_SERVICE"] = "queue_api_service";
     MessageHistoryRoles["USER"] = "user";
 })(MessageHistoryRoles || (MessageHistoryRoles = {}));
-export const AUTOMATED_JOB_APPLICATIONS_QUEUE_NAME = "automated-jobhunt-session";
-export const FIRST_LOGIN_QUEUE_NAME = "first-login-session";
 export const MESSAGE_HISTORY_TABLE_NAME = "jobhuntSessionMessages";
 export const PROFILES_TABLE_NAME = "jobSearchProfiles";
+export var LinkedInQueueNames;
+(function (LinkedInQueueNames) {
+    LinkedInQueueNames["FIRST_AUTH"] = "linkedin-first-authentication";
+    LinkedInQueueNames["BROWSER_AUTOMATION"] = "linkedin-automated-job-applications";
+})(LinkedInQueueNames || (LinkedInQueueNames = {}));
