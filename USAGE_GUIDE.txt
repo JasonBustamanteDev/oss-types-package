@@ -13,4 +13,5 @@ DO NOT STORE API KEYS, SECRETS, OR PROPRIETARY CODE IN HERE
 If you must do the above, make the repo private first
 
 HOW TO UPDATE TYPES WHEN DB SCHEMAS CHANGE
+npx supabase login
 npx supabase gen types typescript --remote="jgvuigssexmkwtoqfvbt" --schema public > src/supabase_types.ts

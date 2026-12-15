@@ -50,10 +50,10 @@ export type Database = {
                     createdAt: string;
                     education: Json | null;
                     id: string;
-                    indeedAuthenticated: boolean;
                     isCompleteAndValid: boolean;
                     languages: Json | null;
                     linkedinAuthenticated: boolean;
+                    linkedinResumeUploaded: boolean | null;
                     location: Json | null;
                     mediaLinks: Json | null;
                     personalDetails: Json | null;
@@ -69,10 +69,10 @@ export type Database = {
                     createdAt?: string;
                     education?: Json | null;
                     id: string;
-                    indeedAuthenticated?: boolean;
                     isCompleteAndValid: boolean;
                     languages?: Json | null;
                     linkedinAuthenticated?: boolean;
+                    linkedinResumeUploaded?: boolean | null;
                     location?: Json | null;
                     mediaLinks?: Json | null;
                     personalDetails?: Json | null;
@@ -87,10 +87,10 @@ export type Database = {
                     createdAt?: string;
                     education?: Json | null;
                     id?: string;
-                    indeedAuthenticated?: boolean;
                     isCompleteAndValid?: boolean;
                     languages?: Json | null;
                     linkedinAuthenticated?: boolean;
+                    linkedinResumeUploaded?: boolean | null;
                     location?: Json | null;
                     mediaLinks?: Json | null;
                     personalDetails?: Json | null;
