@@ -27,6 +27,7 @@ export var ChannelEvents;
     ChannelEvents["NEW_TAB_OPENED"] = "new tab opened";
     ChannelEvents["SWITCH_TO_MAIN_TAB"] = "make iframe preview the main tab";
     ChannelEvents["SWITCH_TO_SECONDARY_TAB"] = "make iframe preview the secondary tab";
+    ChannelEvents["RESUME_NOT_UPLOADED"] = "user must upload their resume before continuing";
     // Events emitted by Nuxt Client (prefix __)
     ChannelEvents["__STOP_LINKEDIN_FIRST_AUTH_SESSION"] = "stop linkedin first auth session";
     ChannelEvents["__STOP_LINKEDIN_JOBHUNT_SESSION"] = "stop linkedin automated jobhunt session";

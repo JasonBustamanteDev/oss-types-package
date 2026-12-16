@@ -29,6 +29,7 @@ export enum ChannelEvents {
   NEW_TAB_OPENED = "new tab opened",
   SWITCH_TO_MAIN_TAB = "make iframe preview the main tab",
   SWITCH_TO_SECONDARY_TAB = "make iframe preview the secondary tab",
+  RESUME_NOT_UPLOADED = "user must upload their resume before continuing",
 
   // Events emitted by Nuxt Client (prefix __)
   __STOP_LINKEDIN_FIRST_AUTH_SESSION = "stop linkedin first auth session",
