@@ -89,7 +89,7 @@ export type QueueItemPayload = {
   searchFilters: JobSearchFilters;
   profileData: Record<string, any>;
   formFieldDescriptions: Record<string, string>;
-  isFirstAuthComplete: boolean
+  hasUserSignedIn: boolean
 };
 export type EnqueueEndpointBodySchema = Omit<QueueItemPayload, 'authId' | 'contextId'>;
 
