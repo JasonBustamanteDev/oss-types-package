@@ -60,7 +60,7 @@ export type Database = {
           isCompleteAndValid: boolean
           languages: Json | null
           linkedinAuthenticated: boolean
-          linkedinResumeUploaded: boolean | null
+          linkedinResumeUploaded: boolean
           location: Json | null
           mediaLinks: Json | null
           personalDetails: Json | null
@@ -79,7 +79,7 @@ export type Database = {
           isCompleteAndValid: boolean
           languages?: Json | null
           linkedinAuthenticated?: boolean
-          linkedinResumeUploaded?: boolean | null
+          linkedinResumeUploaded?: boolean
           location?: Json | null
           mediaLinks?: Json | null
           personalDetails?: Json | null
@@ -97,7 +97,7 @@ export type Database = {
           isCompleteAndValid?: boolean
           languages?: Json | null
           linkedinAuthenticated?: boolean
-          linkedinResumeUploaded?: boolean | null
+          linkedinResumeUploaded?: boolean
           location?: Json | null
           mediaLinks?: Json | null
           personalDetails?: Json | null
