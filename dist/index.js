@@ -25,6 +25,8 @@ export var ChannelEvents;
     ChannelEvents["SESSION_ENDED_IN_FAILURE"] = "session ended in failure";
     ChannelEvents["UPDATE"] = "latest update";
     ChannelEvents["NEW_TAB_OPENED"] = "new tab opened";
+    ChannelEvents["LOCK_IFRAME"] = "lock the iframe";
+    ChannelEvents["UNLOCK_IFRAME"] = "unlock the iframe";
     ChannelEvents["SWITCH_TO_MAIN_TAB"] = "make iframe preview the main tab";
     ChannelEvents["SWITCH_TO_SECONDARY_TAB"] = "make iframe preview the secondary tab";
     ChannelEvents["RESUME_NOT_UPLOADED"] = "user must upload their resume before continuing";
