@@ -24,6 +24,7 @@ export var ChannelEvents;
     ChannelEvents["SESSION_ENDED_SUCCESSFULLY"] = "session ended successfully";
     ChannelEvents["SESSION_ENDED_IN_FAILURE"] = "session ended in failure";
     ChannelEvents["UPDATE"] = "latest update";
+    ChannelEvents["REFRESH_IFRAME"] = "re-render iframe";
     ChannelEvents["NEW_TAB_OPENED"] = "new tab opened";
     ChannelEvents["LOCK_IFRAME"] = "lock the iframe";
     ChannelEvents["UNLOCK_IFRAME"] = "unlock the iframe";

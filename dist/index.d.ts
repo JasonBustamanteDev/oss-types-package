@@ -21,6 +21,7 @@ export declare enum ChannelEvents {
     SESSION_ENDED_SUCCESSFULLY = "session ended successfully",
     SESSION_ENDED_IN_FAILURE = "session ended in failure",
     UPDATE = "latest update",
+    REFRESH_IFRAME = "re-render iframe",
     NEW_TAB_OPENED = "new tab opened",
     LOCK_IFRAME = "lock the iframe",
     UNLOCK_IFRAME = "unlock the iframe",
